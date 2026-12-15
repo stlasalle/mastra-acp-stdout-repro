@@ -1,0 +1,12 @@
+{
+  "name": "mastra-acp-stdout-repro",
+  "private": true,
+  "type": "module",
+  "description": "Minimal repro: @mastra/code-sdk ACP server leaks console.info/console.warn onto the JSON-RPC stdout stream",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@mastra/code-sdk": "1.23.1"
+  }
+}
